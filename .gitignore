@@ -288,4 +288,9 @@ vite.config.ts.timestamp-*
 
 GEMINI.md
 
-config.bat
+
+# env files (secrets)
+.env
+.env.*
+!.env.example
+!.example.env
